@@ -6,6 +6,8 @@ A Codex and Claude skill holding the rules and pipeline notes for making Growtop
 
 All new animation uses **24 fps**. For a single-screen 16:9 music video see [Midnight Heist • Refrain](references/refrain.md) and the [render scripts](scripts/refrain/). The **cinematic standard** covers 4:3 film-look shorts with real Growtopia avatars in foggy 3D sets made from Growtopia sprites, with grain, a muted grade and a slow camera. See [references/cinematic.md](references/cinematic.md).
 
+For fights and first-person views, see [Action camera and POV](references/action-camera.md). **Jackpot GT · Rush** is a bad example for camera movement. The guide identifies where the viewer loses the target and how to keep impacts readable.
+
 ## Install
 
 Copy this folder to `~/.codex/skills/growtopia-blacky/` for Codex or `~/.claude/skills/growtopia-blacky/` for Claude, so that `SKILL.md` sits directly inside it. Include the `references/`, `assets/` and `scripts/` folders.

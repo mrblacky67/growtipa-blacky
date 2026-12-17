@@ -2,6 +2,8 @@
 
 Gunakan contoh ini untuk mempelajari gerak kamera, cahaya karakter, sinkronisasi efek, dan pemeriksaan hasil. Untuk lagu lain, susun ulang pemeran, lokasi, palet, pose dan waktu potong menurut aksinya. Lihat [kode proyek](../scripts/refrain/).
 
+Untuk duel, POV dan benturan, ikuti [panduan kamera aksi](action-camera.md). Kamera Jackpot GT · Rush menjadi contoh buruk yang perlu dihindari.
+
 ## Mencoba di Windows
 
 Salin folder `scripts/refrain` ke folder proyek terpisah. Buka PowerShell di salinan itu. Gunakan Python 3.12, OpenGL 3.3, dan GPU dengan encoder NVENC untuk MP4. Contoh diuji pada RTX 5060 Laptop. Pustaka aset disediakan oleh pembuat video. Folder PNG perlu berisi `items_index.json` dan `01_all_rttex_png/game`. Jika font Bodoni tidak tersedia, atur `GT_FONT` ke berkas TTF lokal.

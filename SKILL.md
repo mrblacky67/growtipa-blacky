@@ -67,9 +67,9 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 - Faces should not be too cute.
 
 **Shots**
-- Vary the coverage: close-up, medium and wide, with unique angles.
-- Use strong camera shake in fights.
-- In flight, use gusty, windy camera buffet.
+- Treat the camera in **Jackpot GT · Rush** as a **bad example**. Never reuse its camera tracks, edit rhythm or stacked roll, zoom and shake. Read [Action and first-person camera](references/action-camera.md) before planning action, POV or camera revisions.
+- Establish direction, keep a clear target and let the actor accelerate into contact. Hold the horizon steady. Use a single motivated camera move and let it settle for the reaction.
+- Keep slot bounces local to the reels. Reserve a brief directional kick for a decisive hit when needed. Show changes in wind through the subject and environment first.
 
 **Format**
 - Render shorts at 1440x1080 for 4:3 and MVs at 1920x1080 for 16:9. Use 24 fps throughout.

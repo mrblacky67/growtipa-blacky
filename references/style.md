@@ -40,11 +40,9 @@
 - For the MV vibe ("heavenly beautiful melancholy"), use gold heaven light, dawn skies and white lilies against the storm city.
 
 ## Camera
-- Vary shots: CU, MCU, two-shot, wide, and a low angle for villains.
-- Use unique moves such as cranes, orbits and dives. Don't reuse the same angle over and over.
-- **Shake:**
-  - In fights, use strong 2D shake plus roll. The MV uses `SHAKE_GAIN` 1.45.
-  - In flight, use a fast gusty buffet (`Shot.buffet` track in `cam3d`; MV levels 11–14, `BUFFET_GAIN` 1.5).
+- Follow the [action and POV guide](action-camera.md). Jackpot GT · Rush is a bad example for camera motion.
+- Choose wide shots for geography, medium shots for a gesture and close-ups for a decision or result. Change the angle when the viewer needs new information.
+- Let the pose and reaction carry the impact. Keep the horizon steady through fast action. A brief kick on contact should settle before the next gesture. Keep changes in wind visible in the costume and scenery.
 - **Lightning:** keep the sun energy low, about 1.15. At 9.0 it blew characters out to white blobs, and Blacky reported that as things "vanishing".
 - **Crowds and hosts:** use a formation with a slow figure-eight drift and screen-space separation. Never use a static, clumped group.
 - **Story:** sad or dramatic endings are welcome, with tense fight scenes and strong VFX.
