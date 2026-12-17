@@ -1,0 +1,30 @@
+# Audio: SFX, beds, mixing
+
+- **Never use the song alone.** On an MV, Blacky asked: "tambahin sfx yg bagus jangan musik doang".
+  - `gt2d/scripts/mvsound.py` layers per-shot SFX, auto events and ambience beds under the song.
+  - Auto events include jumps, wing flaps and the shotgun pump.
+- **No pitched "tuing tuing" water drops:**
+  - `gt_rain_loop` has pitched plinks and loops every 6.9 s.
+  - `gt_heart` is a 984 Hz blip, not a heartbeat.
+  - Use `gen_rain_loop.wav` and `gen_heartbeat.wav` from `growtopia-one-more-dawn/scripts/gen_replacements.py`.
+  - Check every new loop for pitched plinks.
+- **Make heavy hits heavy.** Layer the shotgun from several takes plus a sub drop and a tail, and duck the song about 6 dB on each shot.
+- **Make "heavenly" sound heavenly.** Use choir swells, a choir pad, bells, harp, shimmer, holy whooshes and angel wings.
+  - Key-match tonal clips to the song: `mvkey.py` detects the key with Krumhansl profiles, and pitch shifts stay within -5 to +3 semitones.
+- **Beds by location:**
+  - heaven: ambience plus choir pad
+  - gate: sky wind plus pad
+  - field: birds
+  - also church, storm wind, crowd and rain beds
+- **Mix settings:**
+  - song at -1 dB
+  - beds bus 0.55
+  - 3 dB envelope duck plus per-event ducks
+  - limiter at -1 dBFS
+  - AAC 320k
+- **ElevenLabs:**
+  - Use sound generation through `urllib`, since the venv has no `requests`.
+  - The account is free tier: attribution is required and use is non-commercial.
+  - The key is in `.env` only.
+- **A sound-only change needs only a re-mix and a remux, never a re-render.**
+- Keep the previous final as `_music_only` or `_v1` before overwriting.
