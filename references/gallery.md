@@ -27,6 +27,24 @@ The source files are `WhatsApp Video 2026-12-17 at 00.42.12.mp4` (lighting) and 
 
 Other links from the first request: https://youtu.be/FSFZ-OC_AXI and https://www.youtube.com/watch?v=zuGyksIY638 (style examples for a 4–5 minute Growtopia film).
 
+## Cinematic standard (`assets/cinematic/`)
+
+### References
+
+The cinematic references are listed with links and lessons in [cinematic.md](cinematic.md) and [visual-standards.md](visual-standards.md). Their frames are not republished in this repo.
+
+### Results (`assets/cinematic/results/`)
+
+| File | What it shows |
+|---|---|
+| `field_shot_sheet.jpg` | Nine frames across the 10 s field shot: the daisy close-up, the rack focus to the boy, the crow burst, the crane up to the floating world, the reach. |
+| `field_shot_0s_daisy.jpg` | Opening frame: a pixel daisy sharp at f/1.4, the boy soft behind grass. |
+| `field_shot_4s_rack_focus.jpg` | Focus moving to the boy as the camera starts to rise. |
+| `field_shot_6s_crows.jpg` | Crows bursting from the grass after he looks up. |
+| `field_shot_9s_reach.jpg` | The end: the torn-out Growtopia world floating in the fog, the pylon, the boy reaching toward it, the red scarf as the one accent. |
+| `avatar_outfit_options.jpg` | Outfit options for the avatar. The Ren look (black hair, draped trench coat, red scarf) was used. |
+| `growtopia_env_items.jpg` | Growtopia items useful for cinematic sets: grass, flowers, wheat, birds, buildings, the streetlamp, doors, blocks, trees, fences, signs, seaweed for roots. |
+
 ## Approved results (`assets/results/`)
 
 | File | What it shows |

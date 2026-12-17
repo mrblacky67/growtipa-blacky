@@ -9,6 +9,16 @@
 - **Eevee cost is mostly shadows.** Keep point-light shadows off and `shadow_step_count` at 2.
 - **Work under `D:\claude`, one subfolder per project. Never on drive C.**
 
+## Pipeline (cinematic standard)
+- See [cinematic.md](cinematic.md) for the full recipe. The short version:
+  - `export_assets.py`: export the avatar parts and item sprites.
+  - `build.py`: build the Blender scene. Use `--test` for sheets and `--frames 1:240` for the full render.
+  - `post.py`: the film look.
+  - `sfx.py` and `mix.py`: sound.
+  - `encode.py`: the mp4.
+- **Speed:** test frames at 50% and 16 samples take about 2 to 5 s. Full quality (1440x1080, 64 samples) takes about 3 to 16 s per frame.
+- Run the full render in the background and grade the finished frames while it runs.
+
 ## Pipeline (2.5D engine)
 - `produce.py` runs:
   - export3d

@@ -1,8 +1,10 @@
 # growtopia-blacky
 
-<p align="center"><img src="assets/results/mv_thumbnail_ref_version.jpg" width="85%"></p>
+<p align="center"><img src="assets/cinematic/results/field_shot_9s_reach.jpg" width="75%"></p>
 
 A Claude skill holding the rules and pipeline notes for making Growtopia animations, music videos and thumbnails in Blacky's style.
+
+Since 2026-12-18 the default is the **cinematic standard**: 4:3 film-look shorts with real Growtopia avatars in foggy 3D sets made from Growtopia sprites, with grain, a muted grade and a slow camera. See [references/cinematic.md](references/cinematic.md).
 
 ## Install
 
@@ -11,7 +13,9 @@ Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sit
 ## Contents
 
 - `SKILL.md`: when to use the skill, plus the hard rules
-- `references/style.md`: the look, characters, acting, lighting and camera
+- `references/cinematic.md`: the current standard, its references, and the full Blender, post and sound recipe
+- `scripts/cinematic/`: the field-shot pipeline (avatar export, Blender scene, film look, SFX, mix, encode)
+- `references/style.md`: characters, acting and camera, plus the old 2.5D look
 - `references/audio.md`: SFX, ambience beds and mixing
 - `references/render.md`: the machine, the 2.5D pipeline, and local vs Colab rendering
 - `references/thumbnail.md`: thumbnails, titles and descriptions
@@ -20,7 +24,33 @@ Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sit
 
 ## Gallery
 
-### Finished work
+### Cinematic standard: the field shot (10 s, 4:3)
+
+A boy in a red scarf stands in a foggy pixel-grass field. A torn-out Growtopia world floats above, with crows circling it. The take opens on a daisy, racks focus to the boy, cranes up as the crows burst from the grass, and ends with him reaching toward the world.
+
+<table>
+<tr><td align="center" width="50%"><img src="assets/cinematic/results/field_shot_0s_daisy.jpg" width="100%"><br><sub>0 s: daisy in focus at f/1.4</sub></td><td align="center" width="50%"><img src="assets/cinematic/results/field_shot_4s_rack_focus.jpg" width="100%"><br><sub>4.5 s: rack focus to the boy</sub></td></tr>
+<tr><td align="center" width="50%"><img src="assets/cinematic/results/field_shot_6s_crows.jpg" width="100%"><br><sub>6 s: crows burst from the grass</sub></td><td align="center" width="50%"><img src="assets/cinematic/results/field_shot_9s_reach.jpg" width="100%"><br><sub>9.5 s: he reaches toward the floating world</sub></td></tr>
+</table>
+
+<p align="center"><img src="assets/cinematic/results/field_shot_sheet.jpg" width="85%"><br><sub>Nine frames across the take</sub></p>
+
+<table>
+<tr><td align="center" width="50%"><img src="assets/cinematic/results/growtopia_env_items.jpg" width="100%"><br><sub>Growtopia items used to build cinematic sets</sub></td><td align="center" width="50%"><img src="assets/cinematic/results/avatar_outfit_options.jpg" width="100%"><br><sub>Avatar outfit options (the Ren look was used)</sub></td></tr>
+</table>
+
+### Cinematic references
+
+- Ashita_Field (the main one): https://streamable.com/v82gik
+- Walsii: https://www.youtube.com/@Walsiiiii
+- Film-look tutorial: https://www.youtube.com/watch?v=676Yn7cabx4
+- Tamino "Raven": https://vimeo.com/1228697751
+- palekirill (surreal): https://x.com/palekirill/status/2133598383545663759
+- orangepeelP67 (art direction): https://x.com/orangepeelP67/status/2133268308715782634
+
+Lessons from each are in [references/cinematic.md](references/cinematic.md) and [references/visual-standards.md](references/visual-standards.md).
+
+### Earlier finished work (2.5D and voxel)
 
 <table>
 <tr><td align="center" width="33%"><img src="assets/results/mv_thumbnail_ref_version.jpg" width="100%"><br><sub>MV thumbnail (from the wing-shadow ref)</sub></td><td align="center" width="33%"><img src="assets/results/one_more_dawn_thumbnail.jpg" width="100%"><br><sub>One More Dawn thumbnail</sub></td><td align="center" width="33%"><img src="assets/results/last_seed_thumbnail.jpg" width="100%"><br><sub>The Last Seed thumbnail</sub></td></tr>
