@@ -1,0 +1,8 @@
+__pycache__/
+.ruff_cache/
+*.local.json
+frames/
+evidence.json
+*.mp4
+*.wav
+preview.html

@@ -4,9 +4,21 @@
 
 ![After the Bell, tatapan di bawah meteor](assets/after-the-bell/f493.jpg)
 
-[Studi kamera](references/daren-camera.md) · [Background](references/backgrounds.md) · [Karakter](references/characters.md) · [Galeri](references/gallery.md) · [Kode kamera](scripts/depth18/)
+[Studi kamera](references/daren-local-study.md) · [Background](references/backgrounds.md) · [Karakter](references/characters.md) · [Galeri](references/gallery.md) · [Kode kamera](scripts/depth18/)
 
 Gunakan item dan sprite asli GT untuk tokoh, properti dan lokasi. Bangun kedalaman dengan perspektif, cahaya dan jarak antarlapisan. Tentukan dulu apa yang perlu dilihat penonton, lalu rancang gerak kamera untuk mempertahankan perhatian itu.
+
+## Kamera Daren · 7 video dan 15 adegan
+
+[Standar kamera, parallax dan cahaya](references/daren-local-study.md) · [Laporan interaktif](assets/daren/studi-daren.html) · [Data dan skrip](scripts/daren/)
+
+Buka [berkas HTML](assets/daren/studi-daren.html) di GitHub, pilih **Download raw file**, lalu buka hasil unduhan di browser. Seluruh grafik dan 1.320 pratinjau dapat dilihat offline. Tautan ke video asli memerlukan internet.
+
+| Lintasan mata selama dua detik | Parallax pada tiga gedung |
+| --- | --- |
+| [![Perbandingan jalur mata antara Blue Archive dan After the Bell](assets/daren/mata.png)](references/daren-local-study.md) | [![Penanda gedung dekat dan jauh pada cuplikan Sakamoto Days](assets/daren/adegan.png)](scripts/daren/) |
+
+Pada potret penutup, titik mata di referensi menempuh 35,7 px dan berakhir 31,9 px dari awal. Di GT, jalurnya sepanjang 57,4 px dan jarak akhirnya 10,8 px. Gunakan penggeser untuk menguji gerak searah dengan amplitudo genggam yang berbeda. Garis biru menunjukkan simulasi untuk satu potret. Gambar GT tetap dari render Depth yang sudah ada.
 
 ## After the Bell · Depth
 

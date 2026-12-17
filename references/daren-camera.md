@@ -1,5 +1,7 @@
 # Studi gerak kamera untuk MV Growtopia
 
+> **Pembaruan 18 Desember 2026.** Untuk perencanaan dan evaluasi, dahulukan [kajian tujuh video lokal](daren-local-study.md). Data offset Depth di bawah hanya mencakup satu komponen. Cek juga lintasan mata pada hasil akhir.
+
 Tiga referensi Daren ini dibaca dari sampel pemutar YouTube, dengan maju atau mundur beberapa frame pada bagian terpilih. Waktu dibulatkan ke detik untuk memudahkan pencarian. Catatan ini membedakan gerak yang terlihat dari teknik yang bisa dicoba di proyek. Rekaman akhir tidak memberi tahu software, panjang lensa, posisi kamera 3D atau angka efek yang dipakai editor.
 
 **Tiga bagian yang paling berguna untuk After the Bell**

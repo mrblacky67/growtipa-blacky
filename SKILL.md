@@ -17,7 +17,8 @@ Start a new story with a fresh cast, environment, blocking, palette and shot pla
    - [Gallery](references/gallery.md) shows the current GT renders and the relevant details to inspect.
    - [Character standard](references/characters.md) covers original GT items, hair registration, expressions, costume layering, shading, feet and hand contact.
    - [Background standard](references/backgrounds.md) covers depth, lighting, negative space, occlusion and perspective.
-   - [Daren camera study](references/daren-camera.md) and the [Depth rig](scripts/depth18/) cover controlled handheld motion, timing, POV and parallax. Read these before camera work.
+   - For visual work, start with the [animation standard](references/blacky-animation-standard.md). Read the [seven-film Daren study](references/daren-local-study.md) for framing, movement, camera shake, 3D parallax, focus, lighting and timing. It takes priority over [earlier camera notes](references/daren-camera.md) and past [Depth rig](scripts/depth18/) settings.
+   - The [interactive study](assets/daren/studi-daren.html) compares GT with the reference. Use [the measurements and tools](scripts/daren/) for quantitative checks.
    - [Refrain](references/refrain.md) and its [scripts](scripts/refrain/) cover a 24 fps MV production.
    - [Visual references](references/visual-standards.md) and [acting](references/style.md) give more context. Use [the field workflow](references/cinematic.md) only for a 4:3 cinematic brief.
    - See [audio](references/audio.md), [rendering](references/render.md), [thumbnails](references/thumbnail.md) and [archived projects](references/cast-and-projects.md) as needed.
@@ -51,7 +52,8 @@ Start a new story with a fresh cast, environment, blocking, palette and shot pla
 - Faces should not be too cute.
 
 **Shots**
-- Keep one readable target. Separate slow framing, continuous handheld movement and brief contact impulses. Ease into a motivated move and brake before the reaction.
+- Track a readable point in the finished composite. For a drifting portrait, compare the length of the eye path to its net travel. Start with one motivated move and settle before the reaction. Adjust handheld amplitude per shot, including zero. Keep brief contact impulses separate.
+- Check the light source, lit surface and shadow separately. Cut on a change of attention or a visible consequence. Let individual layers finish moving after the camera settles.
 - Use perspective on GT sprite planes. Check near occlusion against far landmarks without particles. Draw screen overlays after focus and shutter effects.
 - Treat the camera in **Jackpot GT · Rush** as a **bad example**. Never reuse its camera tracks, edit rhythm or stacked roll, zoom and shake. Read [Action and first-person camera](references/action-camera.md) before planning action, POV or camera revisions.
 - Establish direction, keep a clear target and let the actor accelerate into contact. Hold the horizon steady. Use a single motivated camera move and let it settle for the reaction.
