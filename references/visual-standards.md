@@ -1,6 +1,6 @@
 # Blacky's Growtopia visual references
 
-Use these as production references, not as source footage, audio, or files to redistribute. Keep the original Growtopia assets as the basis for characters and world art. This index complements the [reference gallery](gallery.md).
+For a GT music video, read the [character](characters.md), [background](backgrounds.md) and [camera](daren-camera.md) guides first. The [gallery](gallery.md) shows locally produced GT images. Use the links below to study staging and light. Keep reference footage and source audio local.
 
 ## Core visual standards
 

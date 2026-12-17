@@ -1,44 +1,26 @@
 ---
 name: growtopia-blacky
-description: Make Growtopia animated films, music videos and YouTube thumbnails the way Blacky wants them. Covers the cinematic 4:3 film look with real Growtopia avatars in 3D sprite sets (the default since 2026-12-18), the single-screen 16:9 Refrain MV workflow, character acting rules, lighting, camera, SFX and mixing, rendering and thumbnails. Use for any new or revised Growtopia animation, short, MV, SFX pass or thumbnail.
+description: Plan, produce or review Blacky's Growtopia animation, music videos, POV, SFX and thumbnails. Covers GT sprite characters, backgrounds, camera shake, 3D parallax, the 18 fps After the Bell workflow and 24 fps examples. Use for Indonesian requests about animasi Growtopia, MV or GT.
 ---
 
-# Growtopia animation (Blacky's rules)
+# Growtopia animation
 
-These rules come from feedback on four finished projects:
-- **The Last Seed** (3D voxel, 60 fps)
-- **One More Dawn** (2.5D, 30 fps, about 7 minutes)
-- **Angel With A Shotgun** (fallen angel MV, 2.5D, 30 fps, 3:12)
-- **The field shot** (10 s cinematic test, 4:3, 24 fps): the first piece in the new standard
+## Choose the format for the brief
 
-Every rule below was a correction. Breaking one costs a re-render.
+Read the latest brief first. Use a single 1920 × 1080 frame at **18 fps** for After the Bell and similar widescreen music videos. Preserve 24 fps for the existing Refrain and piano workflows and as the default for other animation unless the brief changes it. The 24 ticks per second in the Depth camera are an internal clock. Explicitly set delivery fps, sample the curves at exposure centers and keep audio in seconds.
 
-## Choose the format for this brief
-
-All new animation, including tests and revisions, runs at **24 fps**. For a widescreen MV or a brief like Midnight Heist, use one 1920 × 1080 image and the [Refrain workflow](references/refrain.md). Read its [working example](scripts/refrain/) for rigging, grounding, lighting, moving particles and audio. Use the current brief for aspect ratio and staging. Keep the field workflow for cinematic 4:3 shorts.
-
-## Cinematic shorts
-
-On 2026-12-18 Blacky scrapped the old look ("animasi lama mah gausah itu jelek kita scrap aja kita buat baru"). For a field-style short, start from [references/cinematic.md](references/cinematic.md):
-- a 4:3 film look at 1440x1080, 24 fps
-- real Growtopia avatars as voxel slabs in real-feeling 3D sets made of Growtopia sprites and blocks
-- fog, foreground occlusion, a slow camera with rack focus
-- a muted grade with grain and halation
-- surreal, melancholy ideas
-
-The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tutorial, Tamino "Raven", palekirill and orangepeelP67. The 2.5D notes below still hold for revising the old films, and the character, face, sound and secret rules hold for everything.
+Start a new story with a fresh cast, environment, blocking, palette and shot plan. The gallery shows specific techniques. Check each shot against its own purpose.
 
 ## Before you start
 
-1. **Read the references that apply:**
-   - [references/cinematic.md](references/cinematic.md): the current standard, its references, and the Blender, post and sound recipe from the field shot. Read this first.
-   - [references/visual-standards.md](references/visual-standards.md): visual benchmarks for color, staging, character variety and surrealism, with timestamps and shot checks
-   - [references/style.md](references/style.md): characters, acting, camera, and the old 2.5D look
-   - [references/audio.md](references/audio.md): SFX, beds, mixing
-   - [references/render.md](references/render.md): machine, pipeline, local vs Colab
-   - [references/thumbnail.md](references/thumbnail.md): thumbnails, titles, descriptions
-   - [references/gallery.md](references/gallery.md): every reference image Blacky sent, the YouTube reference frames and the approved results, in `assets/`. Open the matching image before you start.
-   - [references/cast-and-projects.md](references/cast-and-projects.md): cast item lists, stories and the workflow from all three finished projects
+1. Choose references for the task.
+   - [Gallery](references/gallery.md) shows the current GT renders and the relevant details to inspect.
+   - [Character standard](references/characters.md) covers original GT items, hair registration, expressions, costume layering, shading, feet and hand contact.
+   - [Background standard](references/backgrounds.md) covers depth, lighting, negative space, occlusion and perspective.
+   - [Daren camera study](references/daren-camera.md) and the [Depth rig](scripts/depth18/) cover controlled handheld motion, timing, POV and parallax. Read these before camera work.
+   - [Refrain](references/refrain.md) and its [scripts](scripts/refrain/) cover a 24 fps MV production.
+   - [Visual references](references/visual-standards.md) and [acting](references/style.md) give more context. Use [the field workflow](references/cinematic.md) only for a 4:3 cinematic brief.
+   - See [audio](references/audio.md), [rendering](references/render.md), [thumbnails](references/thumbnail.md) and [archived projects](references/cast-and-projects.md) as needed.
 2. **Start from the existing code.** Do not build from zero.
    - Cinematic pipeline: `D:\claude\growtopia-short-field\scripts` (a copy is in [scripts/cinematic/](scripts/cinematic)). It covers avatar export, the Blender scene, film-look post, SFX, mix and encode.
    - 2.5D engine (avatars and items are exported from here): `D:\claude\growtopia-one-more-dawn\scripts`
@@ -56,6 +38,8 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 - The subject must read. In tall grass the avatar stands about waist-deep, never buried to the chin.
 
 **Characters**
+- Use native GT eyes, mouths, arm sprites and clothing. Verify the hairline, temples and pupils at native size. Rotate headwear and both hair layers around the head pivot.
+- Keep shoes and contact shadows on the supporting surface through the entire camera move.
 - Held items sit in the hand at the end of the arm, never on the chest.
 - Both arms hang in front of the torso.
 - Shoes sit behind the pants or skirt.
@@ -67,12 +51,14 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 - Faces should not be too cute.
 
 **Shots**
+- Keep one readable target. Separate slow framing, continuous handheld movement and brief contact impulses. Ease into a motivated move and brake before the reaction.
+- Use perspective on GT sprite planes. Check near occlusion against far landmarks without particles. Draw screen overlays after focus and shutter effects.
 - Treat the camera in **Jackpot GT · Rush** as a **bad example**. Never reuse its camera tracks, edit rhythm or stacked roll, zoom and shake. Read [Action and first-person camera](references/action-camera.md) before planning action, POV or camera revisions.
 - Establish direction, keep a clear target and let the actor accelerate into contact. Hold the horizon steady. Use a single motivated camera move and let it settle for the reaction.
 - Keep slot bounces local to the reels. Reserve a brief directional kick for a decisive hit when needed. Show changes in wind through the subject and environment first.
 
 **Format**
-- Render shorts at 1440x1080 for 4:3 and MVs at 1920x1080 for 16:9. Use 24 fps throughout.
+- Render shorts at 1440x1080 for 4:3 and MVs at 1920x1080 for 16:9. Use the frame rate chosen above throughout production and delivery.
 - No text or titles on the video.
 - Thumbnails without text.
 - Files sent to Blacky must be under 30 MB. Send a small copy next to the master.
@@ -87,6 +73,7 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 
 **Talking to Blacky**
 - Reply in Indonesian.
+- When a piece or revision is ready, show the result and ask “Mau langsung di-push ke Git atau ada yang mau diperbaiki dulu?” Wait for the choice before pushing. If revisions are requested, show the updated result and ask again. Honor an explicit push decision for that version.
 - During long renders, post short status lines. "info" means: report render progress.
 
 ## Secrets

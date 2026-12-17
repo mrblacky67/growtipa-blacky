@@ -1,9 +1,9 @@
 # Style, characters, acting, camera
 
-> **The current look is in [cinematic.md](cinematic.md).** From 2026-12-18 every new piece uses the 4:3 cinematic standard with voxel-slab avatars in 3D sprite sets. The "Growtopia 2D only" and "Lighting look" sections below describe the old 2.5D films and are kept for revising them. The character and acting rules still apply to everything.
+> Start with [characters](characters.md), [backgrounds](backgrounds.md) and [camera](daren-camera.md). Use [the field workflow](cinematic.md) for 4:3 shorts. The older effects below apply to the productions where they were used.
 
-## Growtopia 2D only (the old films)
-- After The Last Seed, every Growtopia video uses flat game sprites on depth layers. The One More Dawn 2.5D engine renders the camera, light and fog in Blender and composites the sprites.
+## Growtopia sprites
+
 - Characters are standard Growtopia player avatars dressed in real items:
   - hair, shirt, pants, feet
   - wings, halo, face items

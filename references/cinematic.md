@@ -1,8 +1,6 @@
-# Cinematic standard (the default from 2026-12-18)
+# Cinematic shorts • 4:3 workflow
 
-On 2026-12-18 Blacky scrapped the old look: "animasi lama mah gausah itu jelek kita scrap aja kita buat baru". The 2.5D parallax films (One More Dawn, the Angel With A Shotgun MV) stay as they are, but **every new Growtopia piece starts from this standard**. The goal is an "Oscar short film" feel, not a game cutscene.
-
-The first piece made to this standard is a 10-second single take, "the field shot". It lives in `D:\claude\growtopia-short-field`, and its scripts are copied into [`scripts/cinematic/`](../scripts/cinematic). Frames from it are in `assets/cinematic/results/`.
+This ten-second field study documents the [Blender pipeline](../scripts/cinematic). Use it for a 4:3 short. For current music videos, start with [the gallery](gallery.md) and the [camera study](daren-camera.md).
 
 ## The references and what each one teaches
 
@@ -11,7 +9,7 @@ Blacky said to study these "sampe masuk ke otak lu" (until they are in your head
 | Reference | What it is | Take from it |
 |---|---|---|
 | **Ashita_Field**, https://streamable.com/v82gik (the main one: "harus kaya gini pokonya") | A voxel Growtopia avatar waist-deep in a painterly grass field, with power pylons and wires, in a mint haze | 4:3 frame, grain, a slow camera, an extreme close-up with bokeh, foreground grass covering the subject. Blacky asked to study it again for character placement, grain, colour, shading, shadow and lighting. |
-| **TvQPouaHNik**, https://www.youtube.com/watch?v=TvQPouaHNik | A Growtopia voxel film | Still the bar for acting, held items and a dynamic camera (sheets in `assets/youtube-refs/`) |
+| **TvQPouaHNik**, https://www.youtube.com/watch?v=TvQPouaHNik | A Growtopia voxel film | Still the bar for acting, held items and a dynamic camera |
 | **Walsii**, https://www.youtube.com/@Walsiiiii (Blacky: "keren keren gw mau visualnya kaya gini") | Short 4:3 animated pieces | Dreamy blur and bloom, one or two colour palettes per piece (amber, deep blue, red on cream, black and white), heavy grain, glitches, minimal type. |
 | **676Yn7cabx4**, https://www.youtube.com/watch?v=676Yn7cabx4 (Blacky: "gw mau animasi kita begini nanti warnanya") | A film-look grading tutorial | The colour: a warm amber or teal-green muted grade, soft halation, lifted blacks, small red accents, wide-angle interiors. |
 | **Tamino "Raven"**, https://vimeo.com/1228697751 (dir. Thibaut Grevet) | A live-action music video | Long-exposure motion blur, a saturated red coat with yellow accents against dark silhouettes, a pink flower path, forest trunks, a burning match. |
