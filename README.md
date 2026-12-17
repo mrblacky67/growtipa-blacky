@@ -2,13 +2,13 @@
 
 <p align="center"><img src="assets/cinematic/results/field_shot_9s_reach.jpg" width="75%"></p>
 
-A Claude skill holding the rules and pipeline notes for making Growtopia animations, music videos and thumbnails in Blacky's style.
+A Codex and Claude skill holding the rules and pipeline notes for making Growtopia animations, music videos and thumbnails in Blacky's style.
 
-Since 2026-12-18 the default is the **cinematic standard**: 4:3 film-look shorts with real Growtopia avatars in foggy 3D sets made from Growtopia sprites, with grain, a muted grade and a slow camera. See [references/cinematic.md](references/cinematic.md).
+All new animation uses **24 fps**. For a single-screen 16:9 music video see [Midnight Heist • Refrain](references/refrain.md) and the [render scripts](scripts/refrain/). The **cinematic standard** covers 4:3 film-look shorts with real Growtopia avatars in foggy 3D sets made from Growtopia sprites, with grain, a muted grade and a slow camera. See [references/cinematic.md](references/cinematic.md).
 
 ## Install
 
-Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sits directly inside it. Include the `references/` and `assets/` folders.
+Copy this folder to `~/.codex/skills/growtopia-blacky/` for Codex or `~/.claude/skills/growtopia-blacky/` for Claude, so that `SKILL.md` sits directly inside it. Include the `references/`, `assets/` and `scripts/` folders.
 
 ## Contents
 

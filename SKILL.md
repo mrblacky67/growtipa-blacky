@@ -1,6 +1,6 @@
 ---
 name: growtopia-blacky
-description: Make Growtopia animated films, music videos and YouTube thumbnails the way Blacky wants them. Covers the cinematic 4:3 film look with real Growtopia avatars in 3D sprite sets (the default since 2026-12-18), the older 2.5D look, character acting rules, lighting, camera, SFX and mixing, rendering and thumbnails. Use for any new or revised Growtopia animation, short, MV, SFX pass or thumbnail.
+description: Make Growtopia animated films, music videos and YouTube thumbnails the way Blacky wants them. Covers the cinematic 4:3 film look with real Growtopia avatars in 3D sprite sets (the default since 2026-12-18), the single-screen 16:9 Refrain MV workflow, character acting rules, lighting, camera, SFX and mixing, rendering and thumbnails. Use for any new or revised Growtopia animation, short, MV, SFX pass or thumbnail.
 ---
 
 # Growtopia animation (Blacky's rules)
@@ -13,9 +13,13 @@ These rules come from feedback on four finished projects:
 
 Every rule below was a correction. Breaking one costs a re-render.
 
-## The cinematic standard comes first
+## Choose the format for this brief
 
-On 2026-12-18 Blacky scrapped the old look ("animasi lama mah gausah itu jelek kita scrap aja kita buat baru"). Every new piece starts from [references/cinematic.md](references/cinematic.md):
+All new animation, including tests and revisions, runs at **24 fps**. For a widescreen MV or a brief like Midnight Heist, use one 1920 × 1080 image and the [Refrain workflow](references/refrain.md). Read its [working example](scripts/refrain/) for rigging, grounding, lighting, moving particles and audio. Use the current brief for aspect ratio and staging. Keep the field workflow for cinematic 4:3 shorts.
+
+## Cinematic shorts
+
+On 2026-12-18 Blacky scrapped the old look ("animasi lama mah gausah itu jelek kita scrap aja kita buat baru"). For a field-style short, start from [references/cinematic.md](references/cinematic.md):
 - a 4:3 film look at 1440x1080, 24 fps
 - real Growtopia avatars as voxel slabs in real-feeling 3D sets made of Growtopia sprites and blocks
 - fog, foreground occlusion, a slow camera with rack focus
@@ -45,9 +49,9 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 ## Hard rules (summary)
 
 **Look**
-- The cinematic standard: 4:3, fog, grain, a muted grade, one warm or red accent, foreground occlusion, a slow camera, shallow DOF.
+- The field style uses 4:3, fog, grain, a muted grade, one warm or red accent, foreground occlusion, a slow camera, shallow DOF.
 - Sets are built from Growtopia sprites and blocks: grass cards, block cubes, item props.
-- Characters are real Growtopia avatars dressed in real game items, shown as thin voxel slabs. Never custom-modelled 3D or anime characters.
+- Characters are real Growtopia avatars dressed in real game items, shown as flat sprites for the MV or thin voxel slabs in the field workflow. Never custom-modelled 3D or anime characters.
 - "Make it your own" means mixing, recolouring and editing game items, not modelling new ones.
 - The subject must read. In tall grass the avatar stands about waist-deep, never buried to the chin.
 
@@ -68,7 +72,7 @@ The references behind it are Ashita_Field, TvQPouaHNik, Walsii, a film-look tuto
 - In flight, use gusty, windy camera buffet.
 
 **Format**
-- Cinematic pieces: 4:3 at 1440x1080, 24 fps. The 2.5D films were 30 fps at 1080p.
+- Render shorts at 1440x1080 for 4:3 and MVs at 1920x1080 for 16:9. Use 24 fps throughout.
 - No text or titles on the video.
 - Thumbnails without text.
 - Files sent to Blacky must be under 30 MB. Send a small copy next to the master.
