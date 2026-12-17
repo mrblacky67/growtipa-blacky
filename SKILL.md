@@ -19,6 +19,8 @@ Every rule below was a correction. Breaking one costs a re-render.
    - [references/audio.md](references/audio.md): SFX, beds, mixing
    - [references/render.md](references/render.md): machine, pipeline, local vs Colab
    - [references/thumbnail.md](references/thumbnail.md): thumbnails, titles, descriptions
+   - [references/gallery.md](references/gallery.md): every reference image Blacky sent, the YouTube reference frames and the approved results, in `assets/`. Open the matching image before you start.
+   - [references/cast-and-projects.md](references/cast-and-projects.md): cast item lists, stories and the workflow from all three finished projects
 2. **Start from the existing 2.5D engine.** Do not build a new one.
    - Engine: `D:\claude\growtopia-one-more-dawn\scripts`
    - MV fork: `D:\claude\growtopia-fallen-angel-mv\gt2d\scripts`

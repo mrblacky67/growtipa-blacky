@@ -4,7 +4,7 @@ A Claude skill holding the rules and pipeline notes for making Growtopia animati
 
 ## Install
 
-Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sits directly inside it.
+Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sits directly inside it. Include the `references/` and `assets/` folders.
 
 ## Contents
 
@@ -13,3 +13,5 @@ Copy this folder to `~/.claude/skills/growtopia-blacky/`, so that `SKILL.md` sit
 - `references/audio.md`: SFX, ambience beds and mixing
 - `references/render.md`: the machine, the 2.5D pipeline, and local vs Colab rendering
 - `references/thumbnail.md`: thumbnails, titles and descriptions
+- `references/gallery.md` and `assets/`: reference images, YouTube reference frames and approved results
+- `references/cast-and-projects.md`: casts, stories and the workflow
