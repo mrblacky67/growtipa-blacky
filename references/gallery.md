@@ -43,3 +43,7 @@ Other links from the first request: https://youtu.be/FSFZ-OC_AXI and https://www
 | `mv_thumbnail_ref_version.jpg` | The final MV thumbnail made from the wing-shadow reference. |
 | `mv_thumbnail_v1.jpg` | The first MV thumbnail design, kept as v1. |
 | `growtopia_wing_items.jpg` | Growtopia wing items and their silhouettes. Item shapes are too small and blobby to use as big shadows, so draw the wing instead. |
+
+## Additional visual benchmarks
+
+See [Blacky's Growtopia visual references](visual-standards.md) for the updated source links and production checks.

@@ -16,6 +16,7 @@ Every rule below was a correction. Breaking one costs a re-render.
 
 1. **Read the references that apply:**
    - [references/style.md](references/style.md): look, characters, acting, camera
+   - [references/visual-standards.md](references/visual-standards.md): visual benchmarks for color, staging, character variety and surrealism
    - [references/audio.md](references/audio.md): SFX, beds, mixing
    - [references/render.md](references/render.md): machine, pipeline, local vs Colab
    - [references/thumbnail.md](references/thumbnail.md): thumbnails, titles, descriptions
