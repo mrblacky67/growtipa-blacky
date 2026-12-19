@@ -1,0 +1,43 @@
+DISCLAIMER
+
+No generative AI was used to create the sprite artwork. Every in-game asset comes from Growtopia and was used either as-is or with modifications for this film.
+
+Codex assisted with the animation code. Rushia’s inner voice was generated using the Belle B voice from ElevenLabs.
+
+SPECIAL THANKS
+
+Shoutout to Alip, Helmyzr, Bluez/Jidan, Wali, Dwi, Fryan, Fitz, Rayyan, Dem, and everyone who helped bring Sinner’s Voice to life. Thank you for being part of this film.
+
+ABOUT THE FILM
+
+Long after the Batak Blyss concert ends, Rushia can still see the guitarist’s hands.
+
+Back in her room, she picks up her guitar and tries to play the same passage. She misses a note. Starts over. Misses it again.
+
+Then the stage lights come on, and this time, she’s the one standing under them.
+
+Sinner’s Voice is a Growtopia short film about the moment someone you look up to becomes the person you measure yourself against.
+
+MUSIC & SOUND
+
+“Color” — Hakubi
+“Dareka no Kamisama ni Naritakatta” — Hakubi
+Both songs are from the album Era. ℗ 2021 PONY CANYON INC.
+
+“Dreamy Cinematic Riser” — black_kumizhi
+
+INSPIRATIONS
+
+Girls Band Cry, Episode 11 — the concert lighting and the way the performance feels from the crowd
+https://www.youtube.com/watch?v=tr8psNtqYxg
+
+Run Makoto Run by Qwaqa — the running sequence and the shifting worlds around Rushia
+https://www.youtube.com/watch?v=13EoGmVBNhE
+
+Daren — camera movement, lighting, and parallax
+
+Walsii — Growtopia animation and character movement
+https://www.youtube.com/@Walsiiiii
+
+Anderson Animation by Walsiii — the footwork used in the doorway scene
+https://github.com/Walsiii/anderson-animation

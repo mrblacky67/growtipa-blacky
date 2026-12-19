@@ -8,6 +8,20 @@
 
 Gunakan item dan sprite asli GT untuk tokoh, properti dan lokasi. Bangun kedalaman dengan perspektif, cahaya dan jarak antarlapisan. Tentukan dulu apa yang perlu dilihat penonton, lalu rancang gerak kamera untuk mempertahankan perhatian itu.
 
+## Sinner’s Voice · Film lima adegan
+
+**1440 × 1080 · 4:3 · 15 fps · 2.923 frame · 03:14,867**
+
+[![Rushia berlari di antara not dan gitar, frame asli 2191](assets/sinners-voice/f2191.png)](references/sinners-voice.md)
+
+[Alur produksi dan audio](references/sinners-voice.md) · [Rig, tangan dan langkah](references/sinners-voice-animation.md) · [Background, kamera dan lighting](references/sinners-voice-backgrounds.md) · [Kode dan cara render](scripts/sinners-voice/)
+
+Ikuti satu petikan gitar dari konser ke kamar Rushia. Bandingkan dua frame berurutan saat gitar menghilang, lihat perubahan dunia di balik gitar yang melintas, lalu periksa bagaimana kamera menjauh dari bunga tanpa menggeser judul.
+
+| Konser | Kamar | Bunga dan suara | Lari | Ranjang kosong |
+| --- | --- | --- | --- | --- |
+| ![Konser](assets/sinners-voice/f0051.jpg) | ![Kamar](assets/sinners-voice/f0901.jpg) | ![Waveform](assets/sinners-voice/f1375.jpg) | ![Gerhana](assets/sinners-voice/f2238.jpg) | ![Judul](assets/sinners-voice/f2912.jpg) |
+
 ## Kamera Daren · 7 video dan 15 adegan
 
 [Standar kamera, parallax dan cahaya](references/daren-local-study.md) · [Laporan interaktif](assets/daren/studi-daren.html) · [Data dan skrip](scripts/daren/)

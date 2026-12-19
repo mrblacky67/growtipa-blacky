@@ -4,6 +4,8 @@ Mulai dari hal yang harus dilihat penonton. Pada gambar di bawah, mata bergerak 
 
 ![Bukit dan meteor di After the Bell](../assets/after-the-bell/f493.jpg)
 
+Untuk latihan dari satu film lengkap, buka [set Sinner’s Voice](sinners-voice-backgrounds.md). Ikuti proyeksi panggung, lima bidang kamar, transisi dua dunia di balik gitar dan tes kamera ranjang.
+
 ## Susun ruang dari aset GT
 
 1. Tandai horizon, arah tatapan, letak kaki, jalur prop dan sumber cahaya. Sisakan ruang untuk rambut, tangan serta gerak susulan. Pilih satu garis ruang yang masih bisa dikenali saat kamera bergerak.

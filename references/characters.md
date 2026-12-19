@@ -4,6 +4,8 @@ Gunakan kepala, badan, tangan, mata, mulut dan item GT asli. Rancang pemeran bar
 
 ![Delapan kostum After the Bell dalam ukuran dan pencahayaan pembanding](../assets/after-the-bell/cast.png)
 
+Lihat [gerak karakter di Sinner’s Voice](sinners-voice-animation.md) untuk penempatan poni per item, pakaian tampak belakang, artikulasi vokalis, genggaman gitar dan pengujian kontak sepatu.
+
 ## Memilih item
 
 Urutan dibaca dari kiri ke kanan, mulai baris atas. Ini contoh kombinasi yang dipakai di *After the Bell*. Warna pada lembar pemeran bisa berbeda dari warna item asli karena pewarnaan ulang.

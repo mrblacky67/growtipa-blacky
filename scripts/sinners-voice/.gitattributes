@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.mjs text eol=lf
+*.glsl text eol=lf
+*.srt text eol=lf
+*.json text eol=lf
+*.png binary

@@ -2,6 +2,18 @@
 
 Semua gambar di halaman ini berasal dari render GT atau lembar kerja proyek. Klik gambar untuk memeriksa detail. Nomor frame dimulai dari nol.
 
+## Sinner’s Voice · 4:3 pada 15 fps
+
+[Film dan audio](sinners-voice.md) · [Animasi](sinners-voice-animation.md) · [Set dan kamera](sinners-voice-backgrounds.md) · [Kode](../scripts/sinners-voice/) · [PNG asli f2191](../assets/sinners-voice/f2191.png)
+
+| Panggung f1813 | Kamar f1814 |
+| --- | --- |
+| ![Rushia tampil solo](../assets/sinners-voice/f1813.jpg) | ![Kembali ke kamar](../assets/sinners-voice/f1814.jpg) |
+
+| Pintu | Api | Gitar melintas | Kebun | Penutup |
+| --- | --- | --- | --- | --- |
+| ![Pintu](../assets/sinners-voice/f0871.jpg) | ![Api](../assets/sinners-voice/f1539.jpg) | ![Gitar](../assets/sinners-voice/f2091.jpg) | ![Kebun](../assets/sinners-voice/f2435.jpg) | ![Penutup](../assets/sinners-voice/f2912.jpg) |
+
 ## After the Bell · Depth
 
 ![Urutan 24 cuplikan dari render 18 fps](../assets/after-the-bell/shots.jpg)

@@ -1,0 +1,27 @@
+# Local inputs and outputs. Only the two small Study inputs and a QA helper ship.
+.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.log
+*.wav
+*.mp3
+*.aac
+*.m4a
+*.ogg
+*.mov
+*.mp4
+*.ffconcat
+Audio/
+Final/
+**/Study/*
+!scene1/Concert12/Study/frames.py
+!scene2/Cut06/Study/objects.txt
+!scene2/Cut06/Study/stride.json
+*.png
+*.jpg
+!scene1/Concert12/bg/reverse_*.png
+scene1/Concert12/bg/reverse_preview.png
+!scene1/Concert12/bg/kit/*.png
+!scene2/Cut06/room/*.png
+scene1/Concert12/bg/layout.json
