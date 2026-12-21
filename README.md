@@ -8,6 +8,14 @@
 
 Gunakan item dan sprite asli GT untuk tokoh, properti dan lokasi. Bangun kedalaman dengan perspektif, cahaya dan jarak antarlapisan. Tentukan dulu apa yang perlu dilihat penonton, lalu rancang gerak kamera untuk mempertahankan perhatian itu.
 
+## Lonely Fight
+
+**1920 × 1080 · 12 fps · 05:45**
+
+[![Lonely Fight, langkah di bawah gerhana saat kota terbakar](assets/lonely-fight/f3376.jpg)](references/lonely-fight.md)
+
+[Thumbnail asli](assets/lonely-fight/f3376.jpg) · [Deskripsi, disclaimer dan kredit musik](assets/lonely-fight/description.txt) · [Catatan transisi](references/lonely-fight.md)
+
 ## Sinner’s Voice · Film lima adegan
 
 **1440 × 1080 · 4:3 · 15 fps · 2.923 frame · 03:14,867**

@@ -2,6 +2,12 @@
 
 Semua gambar di halaman ini berasal dari render GT atau lembar kerja proyek. Klik gambar untuk memeriksa detail. Nomor frame dimulai dari nol.
 
+## Lonely Fight · 12 fps
+
+[![Lonely Fight, frame 3376 dari Scene 5](../assets/lonely-fight/f3376.jpg)](../assets/lonely-fight/f3376.jpg)
+
+[Frame 3376](../assets/lonely-fight/f3376.jpg) · [Deskripsi dan disclaimer](../assets/lonely-fight/description.txt) · [Catatan film](lonely-fight.md)
+
 ## Sinner’s Voice · 4:3 pada 15 fps
 
 [Film dan audio](sinners-voice.md) · [Animasi](sinners-voice-animation.md) · [Set dan kamera](sinners-voice-backgrounds.md) · [Kode](../scripts/sinners-voice/) · [PNG asli f2191](../assets/sinners-voice/f2191.png)
