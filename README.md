@@ -8,6 +8,20 @@
 
 Gunakan item dan sprite asli GT untuk tokoh, properti dan lokasi. Bangun kedalaman dengan perspektif, cahaya dan jarak antarlapisan. Tentukan dulu apa yang perlu dilihat penonton, lalu rancang gerak kamera untuk mempertahankan perhatian itu.
 
+## Growtopia Background · Membuat set 2,5D
+
+[Skill khusus latar](skills/growtopia-background/SKILL.md) · [Showcase 14 gambar](skills/growtopia-background/references/showcase.md) · [Demo interaktif](skills/growtopia-background/references/room.html) · [Uji tepi kamera](skills/growtopia-background/references/projection.md)
+
+[![Taman bermain kosong dengan bianglala dan kios hadiah](skills/growtopia-background/assets/midway.jpg)](skills/growtopia-background/references/showcase.md)
+
+| Pesisir tanpa tokoh | Pesisir dengan tokoh |
+| --- | --- |
+| [![Pagar dan tiang di bawah gerhana](skills/growtopia-background/assets/coast.jpg)](skills/growtopia-background/assets/coast.jpg) | [![Langkah di depan pagar](skills/growtopia-background/assets/coast-cast.jpg)](skills/growtopia-background/assets/coast-cast.jpg) |
+
+Lihat cara memisahkan jarak gedung, menambatkan kabel pada tiang dan menempatkan pantulan. Di [kamar Rushia](skills/growtopia-background/references/room.html), pilih **Download raw file** lalu buka HTML di browser. Geser kamera, matikan lampu, dan sembunyikan kusen untuk melihat lapisan di belakangnya. Demo berjalan offline.
+
+Skill utama sudah menautkan panduan ini. Untuk memakai `$growtopia-background` secara terpisah, salin folder [skills/growtopia-background](skills/growtopia-background/) ke `~/.codex/skills/growtopia-background`. Galeri, demo dan kalkulator ikut tersalin. Untuk membangun set baru, gunakan koleksi GT di [instalasi utama](#instalasi-dan-aset-growtopia) atau arahkan `GT_PNG` ke koleksi sendiri.
+
 ## Lonely Fight
 
 **1920 × 1080 · 12 fps · 05:45**

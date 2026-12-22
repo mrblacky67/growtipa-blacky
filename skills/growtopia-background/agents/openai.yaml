@@ -1,0 +1,4 @@
+interface:
+  display_name: "Growtopia Background"
+  short_description: "Rancang set GT, cahaya, dan parallax 2,5D"
+  default_prompt: "Gunakan $growtopia-background untuk merancang latar GT, menyusun lapisan, dan menguji cahaya serta gerak kamera."

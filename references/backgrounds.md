@@ -1,5 +1,7 @@
 # Standar background Growtopia
 
+[Skill pembuatan latar](../skills/growtopia-background/SKILL.md) · [Perbandingan set dan komposit](../skills/growtopia-background/references/showcase.md) · [Kamar interaktif](../skills/growtopia-background/references/room.html) · [Kalkulator cadangan tepi](../skills/growtopia-background/references/projection.md)
+
 Mulai dari hal yang harus dilihat penonton. Pada gambar di bawah, mata bergerak dari wajah di kanan menuju meteor di kiri. Langit menyediakan ruang untuk lintasannya. Tepi bukit mengikat telapak ke tanah. Rumput gelap di dekat lensa memberi jarak ke tokoh.
 
 ![Bukit dan meteor di After the Bell](../assets/after-the-bell/f493.jpg)

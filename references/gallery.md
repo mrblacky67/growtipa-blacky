@@ -2,6 +2,12 @@
 
 Semua gambar di halaman ini berasal dari render GT atau lembar kerja proyek. Klik gambar untuk memeriksa detail. Nomor frame dimulai dari nol.
 
+## Latar tanpa tokoh dan komposit
+
+[![Pantulan api di bawah gedung pesisir](../skills/growtopia-background/assets/fireball.jpg)](../skills/growtopia-background/references/showcase.md)
+
+[Bandingkan lima set](../skills/growtopia-background/references/showcase.md) · [Geser kamera kamar Rushia](../skills/growtopia-background/references/room.html) · [Standar latar](../skills/growtopia-background/SKILL.md)
+
 ## Lonely Fight · 12 fps
 
 [![Lonely Fight, frame 3376 dari Scene 5](../assets/lonely-fight/f3376.jpg)](../assets/lonely-fight/f3376.jpg)
