@@ -110,7 +110,7 @@ Jalankan `python -B scripts/check_assets.py` dari folder skill untuk memeriksa i
 
 ## Pemakaian
 
-1. Baca brief terakhir. Untuk MV sejenis *After the Bell*, pakai satu bidang 16:9 pada 18 fps. Contoh *Refrain* dan *Organ Piano GT* menggunakan 24 fps. Pertahankan waktu aksi dan sinkronisasi audio saat mengganti laju gambar.
+1. Periksa brief dan format proyek. Jika rasio atau resolusi belum jelas, tanyakan hanya yang belum dipilih sebelum membuat set atau tes. Tawarkan anamorphic (sekitar 2,39:1), 4:3, atau 16:9 normal dan ikuti resolusi pilihan pengguna. Untuk MV sejenis *After the Bell*, gunakan 18 fps. Contoh *Refrain* dan *Organ Piano GT* menggunakan 24 fps. Pertahankan waktu aksi dan sinkronisasi audio saat mengganti laju gambar.
 2. Tinjau [contoh visual](references/gallery.md), susun pemeran dan lokasi baru, lalu uji satu shot tenang dan satu shot aktif.
 3. Periksa [suara](references/audio.md), [render](references/render.md) dan [thumbnail](references/thumbnail.md). Video, rekaman sumber dan pustaka SFX tetap di proyek lokal.
 4. Tunjukkan hasil dan tanyakan apakah pengguna ingin langsung push ke Git atau memperbaiki sesuatu dahulu.

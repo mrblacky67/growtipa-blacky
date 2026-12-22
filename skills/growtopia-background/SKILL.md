@@ -7,6 +7,14 @@ description: "Rancang, bangun, atau tinjau background Growtopia untuk film, MV, 
 
 Baca brief terbaru dan periksa aset serta shot di kedua sisi cut. Pertahankan format, desain karakter dan arah gerak yang sudah dipilih. Untuk lokasi baru, buat denah dan pencahayaan yang sesuai cerita. Ambil teknik yang relevan dari [showcase](references/showcase.md). Di sana ada set kosong, komposit dengan tokoh, serta contoh satu lokasi yang berubah.
 
+## Pastikan format sebelum menyusun latar
+
+Periksa rasio gambar aktif dan resolusi keluaran yang sudah disepakati untuk proyek ini. Jika ada yang belum jelas, tanyakan hanya yang kurang. Tunggu jawaban sebelum menyusun komposisi, membuat set, atau merender tes. Jika keduanya belum jelas, tanyakan sekaligus.
+
+> “Mau anamorphic (sekitar 2,39:1), 4:3, atau 16:9 normal? Resolusinya mau 1080p, 1440p, 4K, atau ukuran lain?”
+
+Ikuti ukuran khusus jika diminta. Untuk anamorphic, pastikan apakah pengguna mau file lebar tanpa bar atau gambar lebar dengan bar hitam jika pilihan itu belum jelas. Pertahankan format yang sudah dipilih untuk adegan lanjutan dan revisi.
+
 ## Mulai dari posisi penonton
 
 1. Catat apa yang dilihat pertama, apa yang terungkap kemudian, dan bagian mana yang harus tetap kosong. Misalnya, “Mata mengikuti pagar ke boneka di kanan. Siluet bianglala tetap terlihat saat tokoh mendekati kios.”

@@ -7,7 +7,13 @@ description: Plan, produce or review Blacky's Growtopia animation, music videos,
 
 ## Choose the format for the brief
 
-Read the latest brief first. Use a single 1920 × 1080 frame at **18 fps** for After the Bell and similar widescreen music videos. Preserve 24 fps for the existing Refrain and piano workflows and as the default for other animation unless the brief changes it. The 24 ticks per second in the Depth camera are an internal clock. Explicitly set delivery fps, sample the curves at exposure centers and keep audio in seconds.
+Before framing a new shot or building a set, check the latest brief and any format already agreed for this project. If the active aspect ratio or output resolution is unclear, ask only for the missing choice and wait before composing, previewing or rendering. When both are missing, ask in one message.
+
+> “Mau anamorphic (sekitar 2,39:1), 4:3, atau 16:9 normal? Resolusinya mau 1080p, 1440p, 4K, atau ukuran lain?”
+
+Keep confirmed settings across revisions and scenes unless the user changes them. Honor custom formats. For anamorphic output, clarify native wide or letterboxed delivery if unspecified. Compose inside the active image and keep effects out of the bars.
+
+Use **18 fps** for After the Bell and similar widescreen music videos. Preserve 24 fps for the existing Refrain and piano workflows and as the default for other animation unless the brief changes it. The 24 ticks per second in the Depth camera are an internal clock. Explicitly set delivery fps, sample the curves at exposure centers and keep audio in seconds.
 
 Start a new story with a fresh cast, environment, blocking, palette and shot plan. The gallery shows specific techniques. Check each shot against its own purpose.
 
@@ -62,7 +68,7 @@ Start a new story with a fresh cast, environment, blocking, palette and shot pla
 - Keep slot bounces local to the reels. Reserve a brief directional kick for a decisive hit when needed. Show changes in wind through the subject and environment first.
 
 **Format**
-- Render shorts at 1440x1080 for 4:3 and MVs at 1920x1080 for 16:9. Use the frame rate chosen above throughout production and delivery.
+- Use the agreed resolution and aspect ratio. At 1080p, 4:3 uses 1440 × 1080 and normal 16:9 uses 1920 × 1080. Use the frame rate chosen above throughout production and delivery.
 - No text or titles on the video.
 - Thumbnails without text.
 - Files sent to Blacky must be under 30 MB. Send a small copy next to the master.
