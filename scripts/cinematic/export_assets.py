@@ -4,6 +4,7 @@ Character: the MV's Ren look (grey trench, red scarf, black hair), split into he
 head can tilt up and the front arm can rise. Images are mirrored so he faces left (-X in Blender).
 Set: grass atlas, island blocks, house blocks, streetlamp, cherry tree, raven, daisy, roots, scarf tail."""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -16,6 +17,9 @@ import faces  # noqa: E402
 import mvcast  # noqa: E402
 from engine import OX, OY, AL  # noqa: E402
 
+GT_ROOT = Path(os.getenv("GT_PNG") or Path(__file__).resolve().parents[2] / "assets" / "Growtopia_Extracted_PNG").expanduser()
+engine.ITEMS_INDEX = GT_ROOT / "items_index.json"
+engine.ART = engine.ART2 = GT_ROOT / "01_all_rttex_png" / "game"
 OUT = Path(r"D:\claude\growtopia-short-field\sprites")
 OUT.mkdir(exist_ok=True)
 faces.EXPR["lookup"] = ("up", "line", False, 0.0)
@@ -36,7 +40,7 @@ def item(name):
 def icon(name):
     """The item's inventory icon (02_items_all, upscaled 32 -> 1000 with nearest): sample pixel centres back to 32."""
     it = engine._items()[name]
-    im = Image.open(Path(r"D:\edit\asset\Growtopia_Extracted_PNG") / it["output_png"]).convert("RGBA")
+    im = Image.open(GT_ROOT / it["output_png"].replace("\\", "/")).convert("RGBA")
     return im.resize((32, 32), Image.NEAREST)
 
 

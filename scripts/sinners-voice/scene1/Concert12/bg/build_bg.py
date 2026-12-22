@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageColor, ImageOps
 from functools import lru_cache
 
-BASE=Path(os.environ.get('GT_PNG','D:/edit/asset/Growtopia_Extracted_PNG'))
+BASE=Path(os.getenv('GT_PNG') or Path(__file__).resolve().parents[5] / 'assets' / 'Growtopia_Extracted_PNG').expanduser()
 DEST=Path(__file__).resolve().parent
 Q=3
 W,H=600,450

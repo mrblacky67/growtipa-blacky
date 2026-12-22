@@ -6,12 +6,11 @@ Untuk duel, POV dan benturan, ikuti [panduan kamera aksi](action-camera.md). Kam
 
 ## Mencoba di Windows
 
-Salin folder `scripts/refrain` ke folder proyek terpisah. Buka PowerShell di salinan itu. Gunakan Python 3.12, OpenGL 3.3, dan GPU dengan encoder NVENC untuk MP4. Contoh diuji pada RTX 5060 Laptop. Pustaka aset disediakan oleh pembuat video. Folder PNG perlu berisi `items_index.json` dan `01_all_rttex_png/game`. Jika font Bodoni tidak tersedia, atur `GT_FONT` ke berkas TTF lokal.
+Buka PowerShell di `scripts/refrain` pada salinan kerja repo. Gunakan Python 3.12, OpenGL 3.3, dan GPU dengan encoder NVENC untuk MP4. Contoh diuji pada RTX 5060 Laptop. Skrip membaca [aset bawaan](../assets/Growtopia_Extracted_PNG/). Jika hanya menyalin skrip, isi `GT_PNG` dengan jalur absolut folder aset itu. Jika font Bodoni tidak tersedia, atur `GT_FONT` ke berkas TTF lokal.
 
 ```powershell
 uv venv --python 3.12 .venv
 uv pip install --python .venv/Scripts/python.exe -r requirements.txt
-$env:GT_PNG = 'D:/edit/asset/Growtopia_Extracted_PNG'
 .\.venv\Scripts\python.exe build.py
 ```
 
@@ -23,7 +22,7 @@ $env:GT_SFX = 'D:/edit/asset/sfx/sfx'
 .\.venv\Scripts\python.exe verify.py check
 ```
 
-Perintah build menimpa keluaran bernama sama di folder kerja. Simpan versi lama sebelum menjalankan ulang. Musik, rekaman referensi, sprite mentah dan hasil render tetap lokal.
+Perintah build menimpa keluaran bernama sama di folder kerja. Simpan versi lama sebelum menjalankan ulang. Musik, rekaman referensi dan hasil render tetap lokal.
 
 ## Membaca kode
 

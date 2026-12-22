@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-GT_ROOT = Path(os.getenv('GT_PNG', 'D:/edit/asset/Growtopia_Extracted_PNG'))
+GT_ROOT = Path(os.getenv("GT_PNG") or Path(__file__).resolve().parents[4] / "assets" / "Growtopia_Extracted_PNG").expanduser()
 ART = ART2 = GT_ROOT / "01_all_rttex_png" / "game"
 ITEMS_INDEX = GT_ROOT / "items_index.json"
 W, H, FPS = 1920, 1080, 24
@@ -45,7 +45,11 @@ def img(name: str) -> Image.Image:
     p = ART / f"{name}.png"
     if not p.exists():
         p = ART2 / f"{name}.png"
-    return Image.open(p).convert("RGBA")
+    im = Image.open(p).convert("RGBA")
+    # The PNG collection includes enlarged copies. Restore the player grid before cropping cells.
+    native = {"player_arm": (6, 10), "player_head": (128, 64), "pet_butterfly": (128, 32)}
+    size = native.get(name, (256, 256) if name.startswith("player_") and im.width == 1000 else im.size)
+    return im if im.size == size else im.resize(size, Image.NEAREST)
 
 
 @functools.lru_cache(None)

@@ -27,7 +27,7 @@ Start a new story with a fresh cast, environment, blocking, palette and shot pla
    - Cinematic pipeline: `D:\claude\growtopia-short-field\scripts` (a copy is in [scripts/cinematic/](scripts/cinematic)). It covers avatar export, the Blender scene, film-look post, SFX, mix and encode.
    - 2.5D engine (avatars and items are exported from here): `D:\claude\growtopia-one-more-dawn\scripts`
    - MV fork: `D:\claude\growtopia-fallen-angel-mv\gt2d\scripts`
-   - Assets: `D:\edit\asset\Growtopia_Extracted_PNG`
+   - Use [the bundled GT sprites](assets/Growtopia_Extracted_PNG/) relative to this SKILL.md. Resolve item paths in `items_index.json` and animation folders in `06_animated_frames/animation_index.json` from the PNG root. Set `GT_PNG` to its absolute path when copying scripts outside this skill. Run `python -B scripts/check_assets.py` from the skill directory to check the installation.
 3. **Get approval early.** Send a character sheet and one test frame before building shots.
 
 ## Hard rules (summary)

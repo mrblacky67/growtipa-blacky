@@ -44,7 +44,7 @@ def check():
 
 def inputs():
     """Report all missing external files together before a full production run."""
-    gt = Path(os.environ.get('GT_PNG', 'D:/edit/asset/Growtopia_Extracted_PNG'))
+    gt = Path(os.getenv('GT_PNG') or ROOT.parents[1] / 'assets' / 'Growtopia_Extracted_PNG').expanduser()
     sfx = Path(os.environ.get('GT_SFX', 'D:/edit/asset/sfx/sfx'))
     fonts = Path(os.environ.get('GT_FONTS', 'C:/Windows/Fonts'))
     crowd = Path(os.environ.get('GT_CROWD', ROOT/S1/'Audio'))

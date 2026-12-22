@@ -18,7 +18,6 @@ Pemeriksaan di atas hanya memerlukan Python. Ia memeriksa sintaks, urutan skrip,
 py -3.12 -m venv .venv
 $py = (Resolve-Path .venv/Scripts/python.exe).Path
 & $py -m pip install -r requirements.txt
-$env:GT_PNG = 'D:/edit/asset/Growtopia_Extracted_PNG'
 $env:GT_SFX = 'D:/edit/asset/sfx/sfx'
 $env:GT_FONTS = 'C:/Windows/Fonts'
 & $py -B produce.py inputs
@@ -26,11 +25,11 @@ $env:GT_FONTS = 'C:/Windows/Fonts'
 
 ## Bahan yang disiapkan lokal
 
-Gunakan jalur absolut untuk variabel lingkungan. Salin hanya bahan yang boleh dipakai. Folder `Audio` dapat dibuat di masing-masing cut. Video, rekaman, fon dan atlas game mentah tidak disertakan.
+Gunakan jalur absolut untuk variabel lingkungan. Salin hanya bahan yang boleh dipakai. Folder `Audio` dapat dibuat di masing-masing cut. Video, rekaman dan fon perlu disiapkan terpisah.
 
 | Lokasi | Isi |
 | --- | --- |
-| `GT_PNG` | `items_index.json` dan `01_all_rttex_png/game/` dari set GT yang sama. Pertahankan nama sprite dan ukuran atlas. |
+| `GT_PNG` | `items_index.json` dan `01_all_rttex_png/game/` sudah ada di [koleksi bawaan](../../assets/Growtopia_Extracted_PNG/). Isi variabel ini hanya untuk memakai koleksi lain atau ketika memindahkan skrip ke luar repo. |
 | `GT_FONTS` | `Montserrat-Regular.ttf` dan `Montserrat-Italic.ttf`. Utilitas pemeriksaan di Windows juga menggunakan Arial. |
 | `scene1/Concert12/Audio/` | `mv_amb_crowd.wav`. Variabel `GT_CROWD` boleh menunjuk folder lain yang berisi berkas ini. |
 | `scene2/Cut06/Audio/` | `black_kumizhi-dreamy-cinematic-riser-523158.mp3` |

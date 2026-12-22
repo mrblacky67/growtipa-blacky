@@ -5,6 +5,7 @@ import subprocess
 import sys
 import os
 import numpy as np
+from engine import GT_ROOT
 
 p = argparse.ArgumentParser()
 p.add_argument('--song', type=Path, help='Use the first 30 seconds and local GT_SFX library')
@@ -12,7 +13,7 @@ p.add_argument('--movie', action='store_true', help='Render and decode both MP4s
 args = p.parse_args()
 song = args.song.resolve() if args.song else None
 os.chdir(Path(__file__).resolve().parent)
-assets = Path(os.environ.get('GT_PNG', 'D:/edit/asset/Growtopia_Extracted_PNG'))
+assets = GT_ROOT
 if not (assets/'items_index.json').is_file() or not (assets/'01_all_rttex_png/game').is_dir():
     p.error('Set GT_PNG to the absolute path to your PNG library.')
 if song and not song.is_file():

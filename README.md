@@ -76,11 +76,27 @@ Perhatikan hubungan pergelangan, bayangan tangan dan tuts. [Lihat urutan gerak](
 
 [Urutan shot](assets/refrain/sequence.jpg) · [Panduan remake MV](references/refrain.md) · [Skrip render](scripts/refrain/)
 
-## Pemakaian
+## Instalasi dan aset Growtopia
 
-Salin isi repo ke `~/.codex/skills/growtopia-blacky/` atau `~/.claude/skills/growtopia-blacky/` sehingga [SKILL.md](SKILL.md) berada langsung di dalamnya. Ikutkan folder `references`, `assets` dan `scripts`.
+Untuk memasang skill di Codex, jalankan perintah ini dari terminal.
+
+```sh
+git clone --depth 1 https://github.com/mrblacky67/growtipa-blacky.git "$HOME/.codex/skills/growtopia-blacky"
+```
+
+Untuk Claude, ganti `.codex` dengan `.claude`. Jika memakai ZIP, salin seluruh isi folder hasil ekstraksi ke folder skill. Pastikan [SKILL.md](SKILL.md), `assets`, `scripts` dan `references` berada di tingkat yang sama.
+
+[Koleksi GT](assets/Growtopia_Extracted_PNG/) berisi 24.595 PNG (sekitar 370 MB). Semua gambar ikut terpasang langsung melalui Git atau ZIP. Tidak perlu Git LFS atau unduhan tambahan untuk sprite.
+
+- [Indeks item](assets/Growtopia_Extracted_PNG/items_index.json) memuat 11.870 item dan seed. Gabungkan `output_png` dengan folder `Growtopia_Extracted_PNG`.
+- [Indeks animasi](assets/Growtopia_Extracted_PNG/06_animated_frames/animation_index.json) memuat 1.957 entri dan 10.828 frame. Gabungkan `folder` dengan folder yang sama. Gunakan `playback_sequence` untuk urutan frame.
+- [Atlas karakter](assets/Growtopia_Extracted_PNG/01_all_rttex_png/game/) dan [latar](assets/Growtopia_Extracted_PNG/05_backgrounds_weather_and_scenes/) tersedia untuk rig dan set.
+
+Jalankan `python -B scripts/check_assets.py` dari folder skill untuk memeriksa instalasi. Skrip produksi memakai aset bawaan secara otomatis. Jika skrip disalin ke luar folder skill, arahkan `GT_PNG` ke jalur absolut koleksi ini.
+
+## Pemakaian
 
 1. Baca brief terakhir. Untuk MV sejenis *After the Bell*, pakai satu bidang 16:9 pada 18 fps. Contoh *Refrain* dan *Organ Piano GT* menggunakan 24 fps. Pertahankan waktu aksi dan sinkronisasi audio saat mengganti laju gambar.
 2. Tinjau [contoh visual](references/gallery.md), susun pemeran dan lokasi baru, lalu uji satu shot tenang dan satu shot aktif.
-3. Periksa [suara](references/audio.md), [render](references/render.md) dan [thumbnail](references/thumbnail.md). Video, rekaman sumber dan koleksi sprite mentah tetap di proyek lokal.
+3. Periksa [suara](references/audio.md), [render](references/render.md) dan [thumbnail](references/thumbnail.md). Video, rekaman sumber dan pustaka SFX tetap di proyek lokal.
 4. Tunjukkan hasil dan tanyakan apakah pengguna ingin langsung push ke Git atau memperbaiki sesuatu dahulu.
