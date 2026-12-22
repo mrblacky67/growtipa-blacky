@@ -257,7 +257,7 @@ class Look:
         for slot, v in (("hair", hair), ("shirt", shirt), ("pants", pants), ("feet", feet), ("face", face),
                         ("back", back), ("hand", hand), ("chest", chest)):
             setattr(self, slot, wear(slot, v))
-        self.held = held  # name of a custom prop drawn in the front hand (see HELD)
+        self.held = held  # name of a custom prop held in the forward hand (see HELD)
 
     def _key(self):
         return tuple(sorted((k, v) for k, v in self.__dict__.items()))
@@ -280,8 +280,8 @@ CW = 160  # character canvas (room for long weapons swung around)
 OX, OY = (CW - 32) // 2, 72  # where the 32px cell sits inside the canvas
 AL = 128  # arm layer size; the shoulder sits at its centre
 AM = (AL - 32) // 2  # margin from the arm layer to the player cell
-# Two arms hanging at the sides of the torso (torso spans x 8..23), like the good Growtopia animations:
-# the back arm on the left edge, the front arm (facing side, holds the item) on the right edge.
+# F means forward along the gaze, not closer to the camera. The base sprite faces right.
+# Its right hand goes behind the outfit. Mirroring the composite swaps screen sides.
 SHOULDER_F = (24, 17)  # in cell coords
 SHOULDER_B = (8, 17)
 REST_F, REST_B = 7.0, -7.0  # resting splay (deg): hands sit just outside the body
@@ -302,7 +302,7 @@ def _body_parts(look: Look):
 def _arm_layer(look: Look, front: bool, with_item: bool):
     """32x32 layer (cell space) with arm hanging at the shoulder (+ hand item)."""
     body, arm, arm_back, sleeve_col = _body_parts(look)
-    a = arm.copy()  # both arms sit in front of the body (like the good Growtopia animations): same shade
+    a = arm.copy()
     if sleeve_col:
         d = ImageDraw.Draw(a)
         sc = sleeve_col
@@ -384,6 +384,10 @@ def render_actor(look: Look, pose: dict) -> Image.Image:
         lift_f = -1 if (moving and s < -0.4) else 0
         can.alpha_composite(wcell(fsh, fx, fy, look.cloth_tint), (OX + dxb, OY + lift_b))
         can.alpha_composite(wcell(fsh, fx, fy + 1, look.cloth_tint), (OX - dxb, OY + lift_f))
+    # Keep the forward hand and its prop together behind the torso.
+    af = _rot_arm(look, True, arm_f, pose.get("item", True))
+    fx_, fy_ = arm_offset(True)
+    can.alpha_composite(af, (OX + fx_, OY + fy_ + bob))
     # body
     can.alpha_composite(body, (OX, OY + bob))
     if look.pants:
@@ -405,13 +409,10 @@ def render_actor(look: Look, pose: dict) -> Image.Image:
         can.alpha_composite(wcell(*look.face, look.cloth_tint), (OX, OY + bob + look.face_dy))
     if look.hair:
         can.alpha_composite(wcell(*look.hair, look.cloth_tint), (OX + look.hair_dx, OY + look.hair_dy + bob))
-    # both arms in front of the torso
+    # The opposite arm overlaps the outfit.
     ab = _rot_arm(look, False, arm_b, False)
     bx_, by_ = arm_offset(False)
     can.alpha_composite(ab, (OX + bx_, OY + by_ + bob))
-    af = _rot_arm(look, True, arm_f, pose.get("item", True))
-    fx_, fy_ = arm_offset(True)
-    can.alpha_composite(af, (OX + fx_, OY + fy_ + bob))
     if pose.get("facing", 1) < 0:
         can = can.transpose(Image.FLIP_LEFT_RIGHT)
     return can

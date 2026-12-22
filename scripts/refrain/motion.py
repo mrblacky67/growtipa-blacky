@@ -97,16 +97,6 @@ def actor(i,x,y,s,t,flip=1,tilt=0,arm=0,other=.2,nod=0,look=0,vocal=True,prop=No
  # coattails follow one beat behind a shoulder turn
  capeA=ang0+flip*(.086+.073*sin(.5*u-.72)+.27*gust)
  layer(0,0,*loc(-.22,-16.05),64,64,capeA,.83)
- layer(1,0,x if anchor else loc(0,-16)[0],y-16*s if anchor else loc(0,-16)[1],64,64,ang0)
- dx,dy=loc(0,-15.32)
- lip=float(amp[min(F-1,int(t*24+.5))])*(1. if not anchor or i==0 else .638+.334*osc(i*3.02+ph*.44))
- if expression<0:
-    m=(0 if lip<.18 else 2 if lip<.51 else 5 if lip<.74 else 6) if vocal else 0
-    if look<-.4 and m==0:m=4
-    if ((t+i*.37)%2.89<.086 or blink>.4) and expression<0:m=1
- else:m=expression
- # pivot below mouth, rotate about collar without detaching from the neck
- layer(2,m,dx+.68*s*sin(a)+hx*.56*s,dy-.60*s*(1.-cos(a)),64,64,a,1.026)
  def armature(side,r,held):
     r=side*r
     pivotX,pivotY=loc(7.79*side,-14.37)
@@ -130,8 +120,20 @@ def actor(i,x,y,s,t,flip=1,tilt=0,arm=0,other=.2,nod=0,look=0,vocal=True,prop=No
     if held=='lock':
         blade(ex-size*.212,ey-size*.292,size*.75,t,.41+.36*osc(u))
     return ex,ey
+ # Positive local X follows the facing direction, including mirrored shots.
+ grip=armature(1,arm+.093*sin(.5*u-.32),prop)
+ layer(1,0,x if anchor else loc(0,-16)[0],y-16*s if anchor else loc(0,-16)[1],64,64,ang0)
+ dx,dy=loc(0,-15.32)
+ lip=float(amp[min(F-1,int(t*24+.5))])*(1. if not anchor or i==0 else .638+.334*osc(i*3.02+ph*.44))
+ if expression<0:
+    m=(0 if lip<.18 else 2 if lip<.51 else 5 if lip<.74 else 6) if vocal else 0
+    if look<-.4 and m==0:m=4
+    if ((t+i*.37)%2.89<.086 or blink>.4) and expression<0:m=1
+ else:m=expression
+ # pivot below mouth, rotate about collar without detaching from the neck
+ layer(2,m,dx+.68*s*sin(a)+hx*.56*s,dy-.60*s*(1.-cos(a)),64,64,a,1.026)
  armature(-1,other+.088*sin(u*.5+1.),None)
- return armature(1,arm+.093*sin(.5*u-.32),prop)
+ return grip
 def falling(t,depth=1,n=16,shake=0,off=0,spread=1.,dim=1.):
  for j in range(n):
     a,b,c,d,e,l,g,h=cloud[j+81*depth]

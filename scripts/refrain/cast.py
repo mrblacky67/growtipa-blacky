@@ -154,9 +154,10 @@ def avatar(i,m=0):
  return tail,bodytex,head,arm2
 def flat(i,m=0):
  t,b,h,a=avatar(i,m)
- c=fill(64);c.alpha_composite(t);c.alpha_composite(b)
- for x in (21,37):c.alpha_composite(a,(x,32))
- c.alpha_composite(h)
+ c=fill(64);c.alpha_composite(t)
+ c.alpha_composite(a,(37,32))  # right-facing, far arm
+ c.alpha_composite(b);c.alpha_composite(h)
+ c.alpha_composite(a,(21,32))
  return c.crop((2,0,62,50))
 if __name__=='__main__':
  out=Image.new('RGB',(1400,500),'#29232b')

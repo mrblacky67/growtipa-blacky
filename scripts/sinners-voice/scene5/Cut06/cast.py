@@ -321,11 +321,14 @@ def avatar(i,j=0):
  return behind.copy(),body,head,arm
 def assembled(i,j=0):
  t,b,h,a=avatar(i,j)
+ t=t.copy()  # Keep the cached back layer clean across poses.
  if j==15:
     for x in (23,35):t.alpha_composite(a,(x,33))
+ else:
+    t.alpha_composite(a,(37,33))  # right-facing, far arm
  t.alpha_composite(b);t.alpha_composite(h)
  if j!=15:
-    for x in (21,37):t.alpha_composite(a,(x,33))
+    t.alpha_composite(a,(21,33))
  return t
 if __name__=='__main__':
  im=Image.new('RGBA',(1250,620),'#34304b')

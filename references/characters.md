@@ -29,7 +29,9 @@ Bandingkan 5 dan 8. Keduanya memakai kepang yang sama. Kacamata, pita, dasi, war
 2. Susun rambut belakang, kepala, mata dan mulut, kemudian poni serta item depan. Satukan poros putarnya. Sejajarkan pangkal di pelipis dan garis poni di dahi. Periksa rambut panjang secara terpisah karena asal sel bisa berbeda. Jangan memberi satu offset vertikal ke semua gaya.
 3. Cek kepala netral, menoleh, miring, berkedip dan saat tangan terangkat. Pangkal rambut harus tetap menempel dan bentuk tengkorak tertutup. Mata yang sengaja tertutup aksesori boleh terhalang. Mata yang mengarahkan perhatian harus terbaca.
 4. Pilih mata dan mulut secara terpisah. Awali gerak dengan tatapan sebelum kepala menyusul. Hindari taring dan sel mata merah `player_eyes (0,3)`. Untuk marah, coba mata setengah tertutup `(3,3)` dengan mulut masam `(0,2)`.
-5. Letakkan sepatu di belakang celana atau rok dan kedua lengan di depan badan. Ikat prop ke ujung tangan. Saat dilepas, mulailah lintasan dari posisi terakhir genggaman.
+5. Letakkan sepatu di belakang celana atau rok. Saat karakter menghadap kiri, letakkan lengan dan tangan kiri layar di belakang badan dan yang kanan di depan. Saat menghadap kanan, letakkan lengan dan tangan kanan layar di belakang badan dan yang kiri di depan. Cek tumpukan di bahu sebelum dan sesudah membalik sprite. Ikat prop ke ujung tangan. Saat dilepas, mulailah lintasan dari posisi terakhir genggaman.
+
+Uji dua arah hadap dengan `python -B scripts/check_arms.py` dari folder skill setelah memasang Pillow dan NumPy. Tes ini mengayunkan kedua tangan ke dalam dan memeriksa sisi baju yang tertutup tangan.
 
 | Poni dan mata | Tangan dan arah pandang |
 | --- | --- |

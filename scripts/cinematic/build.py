@@ -709,7 +709,8 @@ HEAD = new_obj("head_pivot", parent=ROOT, loc=(nx, 0.0, nz))
 for k in ("neutral", "neutral_blink", "lookup", "lookup_blink"):
     HEADS[k] = sprite_obj(f"head_{k}", f"char_head_{k}", 9.0, NECK, loc=(0, 0.004, 0), parent=HEAD)
 ARMS = {}
-for side, sh, dy in (("f", SHF, -0.205), ("b", SHB, -0.185)):
+# The mirrored boy faces left. Positive Y puts the screen-left arm behind the torso.
+for side, sh, dy in (("f", SHF, 0.205), ("b", SHB, -0.185)):
     ax, az = cpos(*sh)
     piv = new_obj(f"arm_{side}_pivot", parent=ROOT, loc=(ax, dy, az))
     sprite_obj(f"arm_{side}", f"char_arm_{side}", 4.0, (AL / 2, AL / 2), parent=piv)

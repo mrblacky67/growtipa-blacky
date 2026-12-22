@@ -22,7 +22,7 @@ Blacky said to study these "sampe masuk ke otak lu" (until they are in your head
 - **Characters:**
   - Real Growtopia avatars built from item sprites, extruded into thin voxel slabs so they catch real light and shadow.
   - Never custom-modelled or anime characters.
-  - The acting rules still apply: items in hand, arms in front, shoes behind, no clipping, the face rules.
+  - Keep props attached to the hand and shoes behind the outfit. Follow the [arm layering and face rules](characters.md).
 - **Sets:** real-feeling 3D spaces made from Growtopia sprites and blocks: thousands of grass and flower cards, block cubes, and fog that eats the distance.
 - **Placement:**
   - The subject is either small in a vast space or in an extreme close-up, off-centre, with plenty of negative space.
@@ -64,7 +64,7 @@ blender -b --factory-startup -P build.py -- --frames 1:240 --pct 100 --samples 6
 - `char_arm_f` and `char_arm_b`, on 128 px canvases with the shoulder at the centre
 
 `build.py` then builds the avatar:
-- Each part becomes a voxel slab (`voxel_mesh`, a few pixels thick) on a rig: a root, the torso, a head pivot at the neck, and arm pivots at the shoulders in front of the torso.
+- Each part becomes a voxel slab (`voxel_mesh`, a few pixels thick) on a rig: a root, the torso, a head pivot at the neck, and arm pivots at the shoulders. For this left-facing shot put the screen-left arm behind the torso and the right arm in front. Mirror both the body and the layer order for a right-facing shot.
 - The four head slabs are toggled with `hide_render` for blinks and the look-up.
 - Positive Y rotation lifts the head of a left-facing avatar and swings the front arm forward.
 - **Scale:** one pixel is 1/32 m, so the avatar is 1 m tall and the neck is at 0.5 m. Size the grass for that: field grass is about 0.35 to 1 m, and lower right around the subject.

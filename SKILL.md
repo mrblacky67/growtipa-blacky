@@ -43,7 +43,7 @@ Start a new story with a fresh cast, environment, blocking, palette and shot pla
 - Use native GT eyes, mouths, arm sprites and clothing. Verify the hairline, temples and pupils at native size. Rotate headwear and both hair layers around the head pivot.
 - Keep shoes and contact shadows on the supporting surface through the entire camera move.
 - Held items sit in the hand at the end of the arm, never on the chest.
-- Both arms hang in front of the torso.
+- Layer arms by the direction the avatar faces. Facing left, place the screen-left arm and hand behind the torso and the right arm in front. Facing right, place the screen-right arm and hand behind the torso and the left arm in front.
 - Shoes sit behind the pants or skirt.
 - Characters never clip into each other. Run the overlap scan before rendering.
 

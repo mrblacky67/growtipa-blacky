@@ -15,9 +15,9 @@
 ## Character acting
 - The reference for acting, world building and camera is https://www.youtube.com/watch?v=TvQPouaHNik.
 - **Held items:** rig the arm with a shoulder pivot and attach the prop to the hand tip. Items floating on the chest read as ugly.
-- **Arms:** both arms hang in front of the torso, one on each side, with the same shade.
+- **Arms** follow the facing direction. The screen-left arm and hand go behind the torso when facing left. The screen-right arm and hand go behind the torso when facing right.
   - Engine shoulders are at cells (8,17) and (24,17).
-  - Draw both arms after the shirt.
+  - Draw the far arm, then the torso and clothing, then the near arm. Check the shoulder overlap in both directions. Keep the layer order stable during eye movements.
 - **Shoes:** always behind the pants or skirt in depth.
   - Feet items are pairs of sheet rows (2k, 2k+1), and an item may point at the odd row.
   - Mira's boots: `player_feet4`, col 7, rows 2/3.
